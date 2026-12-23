@@ -191,6 +191,49 @@ body {
 /* =========================================
    4. LOADING INTRO & GRID
    ========================================= */
+
+/* --- Skip Intro Button (sits above the intro layer, hides when the intro ends) --- */
+#skip-intro-btn { 
+    position: fixed; 
+    bottom: calc(28px + env(safe-area-inset-bottom, 0px)); 
+    right: 28px; 
+    z-index: 1100; /* Above the intro layer (1000) */
+    padding: 10px 18px; 
+    font-family: 'Fira Code', monospace; 
+    font-size: 0.8rem; 
+    letter-spacing: 2px; 
+    color: rgba(255, 255, 255, 0.75); 
+    background: rgba(5, 5, 5, 0.6); 
+    border: 1px solid rgba(255, 255, 255, 0.25); 
+    border-radius: var(--box-radius); 
+    cursor: pointer; 
+    opacity: 0; 
+    animation: skipBtnFadeIn 0.6s ease 0.8s forwards; /* Appears shortly after the page loads */
+    transition: color 0.2s, border-color 0.2s, background 0.2s, opacity 0.4s; 
+}
+
+#skip-intro-btn:hover, 
+#skip-intro-btn:focus-visible { 
+    color: #ffffff; 
+    border-color: var(--accent-red); 
+    background: rgba(255, 59, 59, 0.12); 
+    outline: none; 
+}
+
+/* Added by JavaScript once the intro has finished or been skipped */
+#skip-intro-btn.hidden { 
+    opacity: 0 !important; 
+    pointer-events: none; 
+}
+
+@keyframes skipBtnFadeIn { 
+    to { opacity: 1; } 
+}
+
+@media (max-width: 768px) { 
+    #skip-intro-btn { right: 16px; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); } 
+}
+
 #intro-layer { 
     position: fixed; 
     inset: 0; 

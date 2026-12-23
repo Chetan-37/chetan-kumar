@@ -32,6 +32,9 @@
         <div id="grid-container"></div>
     </div>
 
+    <!-- Skip Intro Button (visible only while the intro plays) -->
+    <button id="skip-intro-btn" type="button" aria-label="Skip the intro animation">SKIP INTRO <span aria-hidden="true">&#8250;&#8250;</span></button>
+    
     <!-- =========================================
          MAIN CONTENT WRAPPER
     ========================================== -->
@@ -90,6 +93,7 @@
                     
                     <!-- Hero Text and Tagline -->
                     <div class="text-wrapper" id="hero-text">
+                        <!-- @managed:hero-text -->
                         <h1 class="name-title">CHETAN KUMAR</h1>
                         <div class="tagline-row">
                             <div class="tagline-line line-l"></div>
@@ -100,6 +104,7 @@
                             </div>
                             <div class="tagline-line line-r"></div>
                         </div>
+                        <!-- @end:hero-text -->
                     </div>
 
                 </div>
@@ -119,20 +124,22 @@
                     <div id="about-rect">
                         <div id="about-text-content">
                             <!-- Title with Resume Tooltip Link -->
+                            <!-- @managed:about-text -->
                             <div class="about-title-wrapper">
                                 <h3>WHO I AM</h3>
                                 <a href="assets/documents/Chetan_Kumar_Resume.pdf" target="_blank" class="resume-tooltip">VIEW RESUME &#8599;</a>
                             </div>
                             <p>
-                                I am a second-year Computer Science undergraduate at SSSIHL with a 
-                                strong interest in analytical thinking and creative expression.
+                                I am a third-year Computer Science undergraduate at SSSIHL with a strong
+                                interest in analytical thinking and creative expression.
                             </p>
                             <p>
-                                Whether I’m solving complex problems, working with data-driven concepts, 
-                                structuring databases, contributing to sustainability initiatives, or 
-                                crafting cinematic edits, I enjoy transforming ideas into clear, impactful 
-                                outcomes through logic, precision, and creativity.
+                                Whether I’m solving complex problems, working with data-driven concepts,
+                                structuring databases, contributing to sustainability initiatives, or
+                                crafting cinematic edits, I enjoy transforming ideas into clear,
+                                impactful outcomes through logic, precision, and creativity.
                             </p>
+                            <!-- @end:about-text -->
                         </div>
                     </div>
 
@@ -154,6 +161,7 @@
                 <h2 id="education-title">EDUCATION</h2>
                 <div id="education-list">
                     
+                    <!-- @managed:education -->
                     <!-- Item 1: University -->
                     <div class="edu-divider"></div>
                     <div class="edu-item">
@@ -190,6 +198,7 @@
                         </div>
                     </div>
                     <div class="edu-divider"></div>
+                    <!-- @end:education -->
 
                 </div>
             </div>
@@ -379,7 +388,7 @@
 
                                 <!-- Instagram -->
                                 <div class="social-group">
-                                    <a href="https://www.instagram.com/chetan_kumar.37?igsh=dXRlYjVncnowdmlz" target="_blank" class="social-btn">
+                                    <a href="https://www.instagram.com/chetan_kumar.37" target="_blank" class="social-btn">
                                         <svg stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="currentColor" fill="none" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
                                     </a>
                                     <span class="social-tooltip">Instagram</span>
@@ -403,7 +412,7 @@
                                 
                                 <!-- YouTube (Inactive status styled via CSS and Tooltip) -->
                                 <div class="social-group">
-                                    <a href="https://youtube.com/@silenciofeelings2103?si=EqyK88REqW0_pB1G" target="_blank" class="social-btn">
+                                    <a href="https://youtube.com/@silenciofeelings2103" target="_blank" class="social-btn">
                                         <svg stroke-linejoin="round" stroke-linecap="round" stroke-width="2" stroke="currentColor" fill="none" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
                                     </a>
                                     <span class="social-tooltip inactive-tooltip">YouTube <span>(Hiatus)</span></span>

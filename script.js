@@ -30,6 +30,7 @@ const GALLERY_DECK_START = 0.3;
 
 // Projects/Creations Data
 const CREATIONS_DATA = {
+    /* @managed:creations */
     shorts: [
         {
             title: "To Be Free",
@@ -41,23 +42,23 @@ const CREATIONS_DATA = {
             title: "Lets Make A Reel",
             desc: "Dynamic forward-reverse edits of nature scenes, reflecting movement, travel passion, and raw outdoor energy.<br><br><span class='music-credit'>🎵 Audio: <span>Knock Knock - KR$NA and PHENOM</span></span>",
             img: "assets/videos/thumbnails/short/reel.png",
-            link: "https://drive.google.com/file/d/1BcSL0o98lBfvbWBKG2BGwq7R2-PjwJDU/view?usp=drive_link"
+            link: "https://drive.google.com/file/d/1AkXtkSYE-wp3_EPHbh3CC42melkMtsxP/view?usp=drive_link"
         },
         {
             title: "Cold",
-            desc: "Dark-toned cinematic journey through solitude, travel, and quiet appreciation of nature’s beauty.<br><br><span class='music-credit'>🎵 Audio: <span>this is what winter feels like - JVKE </span></span>",
+            desc: "Dark-toned cinematic journey through solitude, travel, and quiet appreciation of nature’s beauty.<br><br><span class='music-credit'>🎵 Audio: <span>this is what winter feels like - JVKE</span></span>",
             img: "assets/videos/thumbnails/short/cold.png",
             link: "https://drive.google.com/file/d/1BcSL0o98lBfvbWBKG2BGwq7R2-PjwJDU/view?usp=drive_link"
         },
         {
             title: "Mandi",
-            desc: "Wide skies and sunset landscapes of Mandi, reflecting travel, warmth, and hope for shared journeys.<br><br><span class='music-credit'>🎵 Audio: <span>Dooron Dooron - Meghdeep Bose, Paresh Pahuja, and shiv </span></span>",
+            desc: "Wide skies and sunset landscapes of Mandi, reflecting travel, warmth, and hope for shared journeys.<br><br><span class='music-credit'>🎵 Audio: <span>Dooron Dooron - Meghdeep Bose, Paresh Pahuja, and shiv</span></span>",
             img: "assets/videos/thumbnails/short/mandi.png",
             link: "https://drive.google.com/file/d/1XcYb9IKJRc67SVTSbYUmZelUJYdNEydU/view?usp=drive_link"
         },
         {
             title: "Palampur",
-            desc: "A warm visual memory of Palampur—tea gardens, mountain shadows, and quiet moments of home.<br><br><span class='music-credit'>🎵 Audio: <span>Paro - Aditya Rikhari and UNPLG'd </span></span>",
+            desc: "A warm visual memory of Palampur—tea gardens, mountain shadows, and quiet moments of home.<br><br><span class='music-credit'>🎵 Audio: <span>Paro - Aditya Rikhari and UNPLG'd</span></span>",
             img: "assets/videos/thumbnails/short/himachal.png",
             link: "https://drive.google.com/file/d/1HEAmWI_J7vuSzHbrlczBKyp2X5y9T7lE/view?usp=drive_link"
         },
@@ -69,7 +70,7 @@ const CREATIONS_DATA = {
         },
         {
             title: "Season Ends",
-            desc: "Foggy, rain-soaked nature scenes reflecting solitude, peace, and the end of a past self.<br><br><span class='music-credit'>🎵 Audio: <span>Heat Waves - Glass Animals </span></span>",
+            desc: "Foggy, rain-soaked nature scenes reflecting solitude, peace, and the end of a past self.<br><br><span class='music-credit'>🎵 Audio: <span>Heat Waves - Glass Animals</span></span>",
             img: "assets/videos/thumbnails/short/season_ends.png",
             link: "https://drive.google.com/file/d/1J16d6fyiJnQs6T2vuK1U6OQniLI7Vd3v/view?usp=drive_link"
         }
@@ -78,27 +79,29 @@ const CREATIONS_DATA = {
     longs: [
         {
             title: "PRIZE DISTRIBUTION 2k26",
-            desc: "A cinematic reflection of a year of sports and cultural events, celebrating teamwork, participation, and true sportsmanship, honoring every effort offered with sincerity and devotion to HIM.<br><br><span class='music-credit'>🎵 Audio: <span>Vikramas Shauryas - NDG Tapes </span></span>",
+            desc: "A cinematic reflection of a year of sports and cultural events, celebrating teamwork, participation, and true sportsmanship, honoring every effort offered with sincerity and devotion to HIM.<br><br><span class='music-credit'>🎵 Audio: <span>Vikramas Shauryas - NDG Tapes</span></span>",
             img: "assets/videos/thumbnails/long/pd.png",
             link: "https://www.linkedin.com/posts/sssihl-ndg_sssihl-prizedistribution-ase-activity-7425068438580244481-nMhT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFVLpZQBTJAKqpEqyce4ZGdB4j4ihqOhdpg"
         },
         {
             title: "Sai-Cyling 4 SAI",
-            desc: "A visual glimpse of S.A.I-CLING practice rides, capturing dedication, teamwork, and devotion during the cycling journey for HIM.<br><br><span class='music-credit'>🎵 Audio: <span>What's Up Danger - Black Caviar and Blackway </span></span>",
+            desc: "A visual glimpse of S.A.I-CLING practice rides, capturing dedication, teamwork, and devotion during the cycling journey for HIM.<br><br><span class='music-credit'>🎵 Audio: <span>What's Up Danger - Black Caviar and Blackway</span></span>",
             img: "assets/videos/thumbnails/long/sai-clying.png",
             link: "https://www.linkedin.com/posts/sssihl-ndg_sssihl-saicling4sai-ndg-activity-7387777052009082880-dZ8A?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAFVLpZQBTJAKqpEqyce4ZGdB4j4ihqOhdpg"
         },
         {
             title: "SPORTS MEET 2k26",
-            desc: "A cinematic glimpse of Sports Meet 2026 at SSSIHL, celebrating discipline, teamwork, and wholehearted effort offered with devotion and dedication.<br><br><span class='music-credit'>🎵 Audio: <span>Shiv Shakti - NDG Tapes </span></span>",
+            desc: "A cinematic glimpse of Sports Meet 2026 at SSSIHL, celebrating discipline, teamwork, and wholehearted effort offered with devotion and dedication.<br><br><span class='music-credit'>🎵 Audio: <span>Shiv Shakti - NDG Tapes</span></span>",
             img: "assets/videos/thumbnails/long/sm26.png",
             link: "https://www.linkedin.com/posts/sssihl-ndg_sssihl-sportsmeet-jan11-ugcPost-7427968859619610627-qSFH?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFVLpZQBTJAKqpEqyce4ZGdB4j4ihqOhdpg"
         }
     ]
+    /* @end:creations */
 };
 
 // Skills Data for Carousel
 const SKILLS_DATA = [
+    /* @managed:skills */
     { title: "Programming & Development", desc: "Python, C, C++, HTML, CSS, JavaScript." },
     { title: "Core CS", desc: "Data Structures & Algorithms, OOPs, DBMS." },
     { title: "Databases", desc: "MySQL and relational data management." },
@@ -109,16 +112,19 @@ const SKILLS_DATA = [
     { title: "AI Prompting", desc: "Certified in ChatGPT Prompt Engineering by DeepLearning.AI." },
     { title: "Web Development", desc: "Pursuing Full Stack Web Development mastery." },
     { title: "Evolving Skillset", desc: "New technical integrations currently in progress." }
+    /* @end:skills */
 ];
 
 // Gallery Images
 const GALLERY_IMAGES = [
+    /* @managed:gallery */
     "assets/gallery/pic (3).jpg", "assets/gallery/pic (9).webp", "assets/gallery/pic (2).webp", 
     "assets/gallery/pic (4).webp", "assets/gallery/pic (5).webp", "assets/gallery/pic (6).webp", 
     "assets/gallery/pic (7).webp", "assets/gallery/pic (8).webp", "assets/gallery/pic (14).webp", 
     "assets/gallery/pic (16).webp","assets/gallery/pic (15).webp", "assets/gallery/pic (17).webp", 
     "assets/gallery/pic (18).webp", "assets/gallery/pic (13).webp", "assets/gallery/pic (19).webp", 
     "assets/gallery/pic (23).webp", "assets/gallery/pic (10).webp"
+    /* @end:gallery */
 ];
 
 /* --------------------------------------------------------------------------
@@ -128,6 +134,7 @@ const GALLERY_IMAGES = [
 // Intro & Layout
 const introLayer = document.getElementById('intro-layer');
 const gridContainer = document.getElementById('grid-container');
+const skipIntroBtn = document.getElementById('skip-intro-btn');
 
 // Custom Cursor
 const cursorInner = document.querySelector('.custom-cursor-inner');
@@ -222,6 +229,7 @@ const lightboxImg = document.getElementById('lightbox-img');
 let pixels = [];
 let pathQueue = [];
 let currentStep = 0;
+let introTimers = []; // Every pending intro timeout, so "Skip Intro" can cancel them all
 
 // Cursor State
 let mouseX = window.innerWidth / 2;
@@ -400,9 +408,9 @@ function playSnake() {
     if (currentStep >= pathQueue.length) {
         pixels[pathQueue[pathQueue.length - 1]].classList.remove('cursor');
         pixels[pathQueue[pathQueue.length - 1]].classList.add('active');
-        setTimeout(() => {
+        introTimeout(() => {
             introLayer.style.opacity = '0'; introLayer.style.pointerEvents = 'none';
-            setTimeout(() => { 
+            introTimeout(() => { 
                 introLayer.style.display = 'none'; 
                 startTerminalSequence(); 
             }, 1000);
@@ -416,7 +424,7 @@ function playSnake() {
     }
     pixels[pixelIdx].classList.add('cursor');
     currentStep++;
-    setTimeout(playSnake, SNAKE_SPEED);
+    introTimeout(playSnake, SNAKE_SPEED);
 }
 
 /* --------------------------------------------------------------------------
@@ -434,18 +442,53 @@ function startTerminalSequence() {
     function typeWriter() {
         if (charIndex < textToType.length) {
             terminalEl.innerHTML += textToType.charAt(charIndex);
-            charIndex++; setTimeout(typeWriter, TYPING_SPEED); 
-        } else { setTimeout(revealPromptAndBreak, 920); } //can change 920 value to change duration of "npm run portfolio"
+            charIndex++; introTimeout(typeWriter, TYPING_SPEED); 
+        } else { introTimeout(revealPromptAndBreak, 920); } //can change 920 value to change duration of "npm run portfolio"
     }
     typeWriter();
 }
 
 function revealPromptAndBreak() {
     scrollPrompt.style.opacity = '1'; scrollPrompt.style.transform = 'scale(1)';
-    setTimeout(() => { 
+    introTimeout(() => { 
         explodeTerminalText(); 
         unlockScroll(); 
+        hideSkipButton(); // The intro is over, so the skip button is no longer needed
     }, IMPACT_DELAY); 
+}
+
+/* --- Skip Intro ---
+   Cancels every pending intro timer and jumps straight to the state the
+   normal intro ends in: hero visible, "SCROLL DOWN" showing, scrolling unlocked. */
+function introTimeout(callback, delay) {
+    const id = setTimeout(callback, delay);
+    introTimers.push(id);
+    return id;
+}
+
+function hideSkipButton() {
+    skipIntroBtn.classList.add('hidden');
+}
+
+function skipIntro() {
+    introTimers.forEach(clearTimeout);
+    introTimers = [];
+    hideSkipButton();
+
+    // Fade out the snake layer quickly (if it is still showing)
+    introLayer.style.transitionDuration = '0.4s';
+    introLayer.style.opacity = '0'; 
+    introLayer.style.pointerEvents = 'none';
+    setTimeout(() => { introLayer.style.display = 'none'; }, 400);
+
+    // Show the hero, clear the terminal text and reveal "SCROLL DOWN"
+    document.querySelector('.portfolio-container').style.opacity = '1';
+    const terminalEl = document.getElementById('terminal-layer');
+    terminalEl.innerHTML = ''; 
+    scrollPrompt.style.opacity = '1'; 
+    scrollPrompt.style.transform = 'scale(1)';
+
+    unlockScroll();
 }
 
 function explodeTerminalText() {
@@ -1092,6 +1135,7 @@ function init() {
     initGallery();
     initCreations();
     lockScroll();
+    skipIntroBtn.addEventListener('click', skipIntro);
     playSnake(); 
 }
 
